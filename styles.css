@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    min-height: 100vh;
+    background-color: #35654d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    font-family: 'Georgia', serif;
+  }
+  
+  /* ── #playing-cards container ── */
+  #playing-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  /* ── Card base ── */
+  .card {
+    display: flex;
+    justify-content: space-between;
+    width: 160px;
+    height: 240px;
+    background-color: #fff;
+    border-radius: 12px;
+    border: 2px solid #ccc;
+    padding: 10px;
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* ── Suit colors ── */
+  .hearts,
+  .diamonds {
+    color: #c0392b;
+  }
+  
+  .spades,
+  .clubs {
+    color: #1a1a2e;
+  }
+  
+  /* ── Left column ── */
+  .left {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: bold;
+    line-height: 1.3;
+  }
+  
+  /* ── Middle column ── */
+  .middle {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* ── Right column ── */
+  .right {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-end;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: bold;
+    line-height: 1.3;
+    transform: rotate(180deg);
+  }
+  
+  /* ── Big center suit ── */
+  .suit.big {
+    font-size: 3.5rem;
+  }
